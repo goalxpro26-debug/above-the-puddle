@@ -1,0 +1,72 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/person1.png"
+}
+images {
+  image: "/art/person2.png"
+}
+images {
+  image: "/art/person3.png"
+}
+images {
+  image: "/art/person4.png"
+}
+images {
+  image: "/art/garment1.png"
+}
+images {
+  image: "/art/garment2.png"
+}
+images {
+  image: "/art/garment3.png"
+}
+images {
+  image: "/art/garment4.png"
+}
+images {
+  image: "/art/garment5.png"
+}
+images {
+  image: "/art/garment6.png"
+}
+images {
+  image: "/art/garment7.png"
+}
+images {
+  image: "/art/garment8.png"
+}
+images {
+  image: "/art/panel.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/scissors.png"
+}
+images {
+  image: "/art/needle.png"
+}
+images {
+  image: "/art/fabric.png"
+}
+images {
+  image: "/art/puddle.png"
+}
+images {
+  image: "/art/camera.png"
+}
+images {
+  image: "/art/particle.png"
+}

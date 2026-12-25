@@ -1,0 +1,2010 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "title": "First Puddle",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 1,
+      "len": 8
+     },
+     {
+      "type": 4,
+      "len": 5
+     },
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 2,
+      "len": 5
+     }
+    ],
+    "fabric": 3,
+    "time": 150,
+    "mission": {
+     "kind": "nocut",
+     "value": 0
+    },
+    "title": "First Puddle",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "score": 700,
+    "alt": 2,
+    "fabric_left": 1,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "sewn": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "win": true,
+    "mission_ok": false,
+    "score": 525
+   }
+  },
+  {
+   "level": 2,
+   "title": "Bus Stop Hems",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 9,
+      "hi": 11
+     },
+     {
+      "name": "Timur",
+      "lo": 7,
+      "hi": 9
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 7
+     },
+     {
+      "type": 5,
+      "len": 11
+     },
+     {
+      "type": 2,
+      "len": 9
+     },
+     {
+      "type": 8,
+      "len": 7
+     }
+    ],
+    "fabric": 3,
+    "time": 144,
+    "mission": {
+     "kind": "fabric",
+     "value": 4
+    },
+    "title": "Bus Stop Hems",
+    "star3": 1,
+    "star2": 3
+   },
+   "optimal": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 875,
+    "alt": 1,
+    "fabric_left": 4,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "win": true,
+    "mission_ok": false,
+    "score": 650
+   }
+  },
+  {
+   "level": 3,
+   "title": "Director Rumor",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 7,
+      "hi": 9
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 1,
+      "len": 11
+     },
+     {
+      "type": 3,
+      "len": 8
+     },
+     {
+      "type": 4,
+      "len": 11
+     },
+     {
+      "type": 6,
+      "len": 7
+     }
+    ],
+    "fabric": 1,
+    "time": 138,
+    "mission": {
+     "kind": "nosew",
+     "value": 0
+    },
+    "title": "Director Rumor",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "cut": [
+     1,
+     0,
+     2,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 4,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "win": true,
+    "mission_ok": false,
+    "score": 525
+   }
+  },
+  {
+   "level": 4,
+   "title": "Wind Off the Steppe",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 7,
+      "hi": 9
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 6,
+      "len": 5
+     },
+     {
+      "type": 1,
+      "len": 7
+     },
+     {
+      "type": 7,
+      "len": 10
+     },
+     {
+      "type": 3,
+      "len": 6
+     }
+    ],
+    "fabric": 3,
+    "time": 132,
+    "mission": {
+     "kind": "fewalt",
+     "value": 5
+    },
+    "title": "Wind Off the Steppe",
+    "star3": 5,
+    "star2": 7
+   },
+   "optimal": {
+    "assign": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     2,
+     0
+    ],
+    "sewn": [
+     3,
+     0,
+     0,
+     1
+    ],
+    "score": 625,
+    "alt": 5,
+    "fabric_left": 1,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  },
+  {
+   "level": 5,
+   "title": "Photo Morning",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 5
+     },
+     {
+      "type": 1,
+      "len": 9
+     },
+     {
+      "type": 5,
+      "len": 8
+     },
+     {
+      "type": 6,
+      "len": 10
+     }
+    ],
+    "fabric": 1,
+    "time": 126,
+    "mission": {
+     "kind": "exact",
+     "value": 0
+    },
+    "title": "Photo Morning",
+    "star3": 3,
+    "star2": 5
+   },
+   "optimal": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     3
+    ],
+    "sewn": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "score": 725,
+    "alt": 3,
+    "fabric_left": 2,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "sewn": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "win": true,
+    "mission_ok": false,
+    "score": 425
+   }
+  },
+  {
+   "level": 6,
+   "title": "Cooling Tower Walk",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 6,
+      "hi": 7
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 7
+     }
+    ],
+    "garments": [
+     {
+      "type": 5,
+      "len": 11
+     },
+     {
+      "type": 8,
+      "len": 7
+     },
+     {
+      "type": 3,
+      "len": 9
+     },
+     {
+      "type": 7,
+      "len": 9
+     }
+    ],
+    "fabric": 1,
+    "time": 120,
+    "mission": {
+     "kind": "smallcut",
+     "value": 5
+    },
+    "title": "Cooling Tower Walk",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "cut": [
+     3,
+     0,
+     0,
+     2
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 6,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "cut": [
+     3,
+     0,
+     0,
+     2
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  },
+  {
+   "level": 7,
+   "title": "Market Shortcut",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 2,
+      "len": 9
+     },
+     {
+      "type": 1,
+      "len": 8
+     },
+     {
+      "type": 3,
+      "len": 7
+     },
+     {
+      "type": 6,
+      "len": 6
+     }
+    ],
+    "fabric": 3,
+    "time": 114,
+    "mission": {
+     "kind": "nocut",
+     "value": 0
+    },
+    "title": "Market Shortcut",
+    "star3": 3,
+    "star2": 5
+   },
+   "optimal": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     1,
+     2
+    ],
+    "score": 625,
+    "alt": 3,
+    "fabric_left": 0,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  },
+  {
+   "level": 8,
+   "title": "Deep Puddles",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 6,
+      "hi": 7
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 9
+     }
+    ],
+    "garments": [
+     {
+      "type": 6,
+      "len": 10
+     },
+     {
+      "type": 2,
+      "len": 7
+     },
+     {
+      "type": 4,
+      "len": 10
+     },
+     {
+      "type": 7,
+      "len": 5
+     }
+    ],
+    "fabric": 2,
+    "time": 108,
+    "mission": {
+     "kind": "fabric",
+     "value": 3
+    },
+    "title": "Deep Puddles",
+    "star3": 4,
+    "star2": 6
+   },
+   "optimal": {
+    "assign": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "cut": [
+     2,
+     0,
+     1,
+     0
+    ],
+    "sewn": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "score": 750,
+    "alt": 4,
+    "fabric_left": 3,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "win": false,
+    "mission_ok": false,
+    "score": 0
+   }
+  },
+  {
+   "level": 9,
+   "title": "Grandma Inspects",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 7
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 8,
+      "len": 8
+     },
+     {
+      "type": 4,
+      "len": 11
+     },
+     {
+      "type": 6,
+      "len": 11
+     }
+    ],
+    "fabric": 0,
+    "time": 102,
+    "mission": {
+     "kind": "nosew",
+     "value": 0
+    },
+    "title": "Grandma Inspects",
+    "star3": 3,
+    "star2": 5
+   },
+   "optimal": {
+    "assign": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "cut": [
+     0,
+     1,
+     3,
+     1
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 825,
+    "alt": 3,
+    "fabric_left": 5,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     1,
+     3
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  },
+  {
+   "level": 10,
+   "title": "Storm Drain Row",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 8,
+      "len": 5
+     },
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 1,
+      "len": 7
+     },
+     {
+      "type": 6,
+      "len": 8
+     }
+    ],
+    "fabric": 2,
+    "time": 96,
+    "mission": {
+     "kind": "fewalt",
+     "value": 4
+    },
+    "title": "Storm Drain Row",
+    "star3": 4,
+    "star2": 6
+   },
+   "optimal": {
+    "assign": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "cut": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "sewn": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "score": 600,
+    "alt": 4,
+    "fabric_left": 0,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     2,
+     0
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  },
+  {
+   "level": 11,
+   "title": "Last Bus Home",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 7,
+      "hi": 9
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Dana",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 8,
+      "len": 10
+     },
+     {
+      "type": 3,
+      "len": 11
+     },
+     {
+      "type": 7,
+      "len": 5
+     },
+     {
+      "type": 5,
+      "len": 9
+     }
+    ],
+    "fabric": 1,
+    "time": 90,
+    "mission": {
+     "kind": "exact",
+     "value": 0
+    },
+    "title": "Last Bus Home",
+    "star3": 4,
+    "star2": 6
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     3,
+     3,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     2,
+     0
+    ],
+    "score": 800,
+    "alt": 4,
+    "fabric_left": 5,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "cut": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     2,
+     0
+    ],
+    "win": true,
+    "mission_ok": false,
+    "score": 450
+   }
+  },
+  {
+   "level": 12,
+   "title": "The Family Photo",
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 9
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 5,
+      "len": 9
+     },
+     {
+      "type": 2,
+      "len": 10
+     },
+     {
+      "type": 1,
+      "len": 9
+     },
+     {
+      "type": 7,
+      "len": 5
+     }
+    ],
+    "fabric": 0,
+    "time": 84,
+    "mission": {
+     "kind": "smallcut",
+     "value": 4
+    },
+    "title": "The Family Photo",
+    "star3": 5,
+    "star2": 7
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     1,
+     2,
+     1,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "score": 675,
+    "alt": 5,
+    "fabric_left": 2,
+    "mission_ok": true
+   },
+   "greedy": {
+    "assign": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "cut": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "win": false,
+    "mission_ok": true,
+    "score": 0
+   }
+  }
+ ],
+ "endless": [
+  {
+   "wave": 1,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 5,
+      "len": 7
+     },
+     {
+      "type": 7,
+      "len": 5
+     },
+     {
+      "type": 1,
+      "len": 10
+     }
+    ],
+    "fabric": 2,
+    "time": 125,
+    "mission": {
+     "kind": "nocut",
+     "value": 0
+    },
+    "title": "Endless Wave 1",
+    "star3": 1,
+    "star2": 3
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "score": 725,
+    "alt": 1,
+    "fabric_left": 1,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 2,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 10
+     }
+    ],
+    "garments": [
+     {
+      "type": 1,
+      "len": 8
+     },
+     {
+      "type": 3,
+      "len": 9
+     },
+     {
+      "type": 5,
+      "len": 9
+     },
+     {
+      "type": 7,
+      "len": 8
+     }
+    ],
+    "fabric": 0,
+    "time": 120,
+    "mission": {
+     "kind": "fabric",
+     "value": 4
+    },
+    "title": "Endless Wave 2",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     1,
+     3,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 4,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 3,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 7,
+      "len": 8
+     },
+     {
+      "type": 1,
+      "len": 8
+     },
+     {
+      "type": 3,
+      "len": 7
+     },
+     {
+      "type": 5,
+      "len": 10
+     }
+    ],
+    "fabric": 2,
+    "time": 115,
+    "mission": {
+     "kind": "nosew",
+     "value": 0
+    },
+    "title": "Endless Wave 3",
+    "star3": 1,
+    "star2": 3
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 875,
+    "alt": 1,
+    "fabric_left": 4,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 4,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 7,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 8,
+      "len": 7
+     },
+     {
+      "type": 2,
+      "len": 7
+     },
+     {
+      "type": 4,
+      "len": 8
+     },
+     {
+      "type": 6,
+      "len": 8
+     }
+    ],
+    "fabric": 3,
+    "time": 110,
+    "mission": {
+     "kind": "fewalt",
+     "value": 2
+    },
+    "title": "Endless Wave 4",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "score": 700,
+    "alt": 2,
+    "fabric_left": 1,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 5,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Timur",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Arman",
+      "lo": 9,
+      "hi": 10
+     }
+    ],
+    "garments": [
+     {
+      "type": 6,
+      "len": 9
+     },
+     {
+      "type": 8,
+      "len": 10
+     },
+     {
+      "type": 2,
+      "len": 6
+     },
+     {
+      "type": 4,
+      "len": 7
+     }
+    ],
+    "fabric": 1,
+    "time": 105,
+    "mission": {
+     "kind": "exact",
+     "value": 0
+    },
+    "title": "Endless Wave 5",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "cut": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "score": 700,
+    "alt": 2,
+    "fabric_left": 1,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 6,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 11
+     },
+     {
+      "type": 5,
+      "len": 7
+     },
+     {
+      "type": 7,
+      "len": 6
+     },
+     {
+      "type": 1,
+      "len": 7
+     }
+    ],
+    "fabric": 2,
+    "time": 100,
+    "mission": {
+     "kind": "smallcut",
+     "value": 3
+    },
+    "title": "Endless Wave 6",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 4,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 7,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 7,
+      "len": 10
+     },
+     {
+      "type": 1,
+      "len": 5
+     },
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 5,
+      "len": 7
+     }
+    ],
+    "fabric": 2,
+    "time": 95,
+    "mission": {
+     "kind": "nocut",
+     "value": 0
+    },
+    "title": "Endless Wave 7",
+    "star3": 1,
+    "star2": 3
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "sewn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "score": 725,
+    "alt": 1,
+    "fabric_left": 1,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 8,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Timur",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Arman",
+      "lo": 8,
+      "hi": 10
+     }
+    ],
+    "garments": [
+     {
+      "type": 5,
+      "len": 11
+     },
+     {
+      "type": 7,
+      "len": 8
+     },
+     {
+      "type": 1,
+      "len": 9
+     },
+     {
+      "type": 3,
+      "len": 7
+     }
+    ],
+    "fabric": 0,
+    "time": 90,
+    "mission": {
+     "kind": "fabric",
+     "value": 4
+    },
+    "title": "Endless Wave 8",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "cut": [
+     3,
+     0,
+     0,
+     1
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 4,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 9,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Timur",
+      "lo": 6,
+      "hi": 8
+     },
+     {
+      "name": "Dana",
+      "lo": 8,
+      "hi": 10
+     },
+     {
+      "name": "Arman",
+      "lo": 6,
+      "hi": 8
+     }
+    ],
+    "garments": [
+     {
+      "type": 3,
+      "len": 10
+     },
+     {
+      "type": 5,
+      "len": 7
+     },
+     {
+      "type": 7,
+      "len": 11
+     },
+     {
+      "type": 1,
+      "len": 11
+     }
+    ],
+    "fabric": 2,
+    "time": 85,
+    "mission": {
+     "kind": "nosew",
+     "value": 0
+    },
+    "title": "Endless Wave 9",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     1,
+     3
+    ],
+    "sewn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 850,
+    "alt": 2,
+    "fabric_left": 6,
+    "mission_ok": true
+   }
+  },
+  {
+   "wave": 10,
+   "def": {
+    "persons": [
+     {
+      "name": "Aigerim",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Timur",
+      "lo": 9,
+      "hi": 10
+     },
+     {
+      "name": "Dana",
+      "lo": 7,
+      "hi": 8
+     },
+     {
+      "name": "Arman",
+      "lo": 9,
+      "hi": 10
+     }
+    ],
+    "garments": [
+     {
+      "type": 6,
+      "len": 9
+     },
+     {
+      "type": 8,
+      "len": 6
+     },
+     {
+      "type": 2,
+      "len": 7
+     },
+     {
+      "type": 4,
+      "len": 10
+     }
+    ],
+    "fabric": 1,
+    "time": 80,
+    "mission": {
+     "kind": "fewalt",
+     "value": 2
+    },
+    "title": "Endless Wave 10",
+    "star3": 2,
+    "star2": 4
+   },
+   "optimal": {
+    "assign": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "cut": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "sewn": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "score": 700,
+    "alt": 2,
+    "fabric_left": 1,
+    "mission_ok": true
+   }
+  }
+ ]
+}

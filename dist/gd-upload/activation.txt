@@ -1,0 +1,31 @@
+GameDistribution activation checklist for Above the Puddle
+Title: Above the Puddle
+Category: Dress-up
+Genre: Dress-up
+Sub Type: Javascript
+Language: English
+Age Group: all five Age Groups (select every age group)
+Intended Target Audience: Male and Female
+HTTPS Ready: checked
+game_id: PLACEHOLDER in game.project [gamedistribution] - replace
+  with the HEX Game ID from the portal Upload tab before upload,
+  rebuild, and re-verify. Do NOT use the numeric entry number.
+Description: see description.txt (200-500 chars)
+Instructions: see instructions.txt (200-500 chars)
+Tags (predefined only, verify each in the portal picker):
+  matching, logic, thinking, relaxing, point-and-click
+Thumbnails: thumb-512x384.jpg, thumb-512x512.jpg, thumb-200x120.jpg
+  (plus thumb-1280x720.jpg and thumb-1280x550.jpg in same folder)
+Upload: AboveThePuddle-gd-upload.zip (index.html at zip root)
+Change Log v1.0.0: First release. 12 levels plus endless waves,
+  garment sorting, one-time cuts, fabric sewing, 6 rotating
+  missions, stars and saved progress.
+Before Request Activation:
+  1. SAVE on the Edit page before navigating to Assets.
+  2. Check HTTPS Ready before the iframe preview.
+  3. Watch a complete ad in the portal iframe player.
+  4. Re-read Age Group and Intended Target Audience from the
+     saved edit page (the portal silently drops them).
+  5. Request Activation (Automatic review). Weekly limit is
+     2 submissions; on refusal keep the game ready and retry
+     after the reset.

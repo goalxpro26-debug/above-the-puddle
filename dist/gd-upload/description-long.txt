@@ -1,0 +1,19 @@
+Above the Puddle is a dress-up tailoring puzzle set in a Kazakhstan steppe power-plant town. A rumor is going around town: the plant director is coming for a family photo. Four family members, four garments on the rack, and one bus that will not wait. Get everyone dressed right and send them out for the photo before the bus timer runs out.
+
+Tap a garment, then tap the person who should wear it. Sorting garments to wearers is free, and swaps cost nothing, so try every combination. The catch is the hems. Steppe wind demands coverage, but the walk to the photo crosses puddles, so a hem that hangs too low comes home soaked. Every garment length has to land inside its wearer window: long enough for the wind, short enough to clear the water.
+
+Too long? Cut it. Each garment can be cut only once, by 1 to 3 units, and the cut cannot be undone, so measure twice. The offcut is not wasted: it becomes fabric. Too short? Sew fabric strips onto a garment to make its hem longer, up to 3 units in total per garment, paid for from your fabric. One family member's spare length is another one's rescue, and every unit you cut from one hem is a unit you might need on the next.
+
+Twelve levels raise the stakes, with tighter windows and less room for a careless cut. Six rotating missions change how you play: make no cuts, do no sewing, finish with fabric left, keep alterations few, land exact hems, or keep offcuts small. Earn stars on every level, keep your saved progress, and when the family is ready, endless waves keep the photo days coming. Three fails end the run.
+
+Features:
+- 12 levels plus endless waves, with 3 fails ending a run
+- Four family members and four garments to sort each round
+- One irreversible cut per garment; the offcut becomes fabric
+- Sew fabric strips to lengthen hems, up to 3 units per garment
+- Every hem must beat the steppe wind and clear the puddles
+- 6 rotating missions, star ratings and saved progress
+- Original code-drawn art and synthesized music and sound
+- Mouse, touch and keyboard controls
+
+Cut once. Sew smart. Stay above the puddle.
