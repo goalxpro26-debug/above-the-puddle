@@ -634,8 +634,11 @@ local function show_play(self, data)
   gui.set_scale(bb, vmath.vector3(0.9, 0.9, 1))
   gui.animate(bb, gui.PROP_SCALE, vmath.vector3(1, 1, 1),
     gui.EASING_OUTBACK, 0.25)
-  otext(self, bb, model.mission_text(def), 0, 0, 0.9, C.ink, 620)
+  local bt = otext(self, bb, model.mission_text(def), 0, 0, 0.9,
+    C.ink, 620)
   self.banner_node = bb
+  self.banner_bg = bb
+  self.banner_text = bt
   self.banner_timer = 2.5
   self.banner_active = true
   sfx.play("sfx_select")
@@ -1083,6 +1086,7 @@ report_state = function(self)
       "|fails=" .. (self.fails or 0) ..
       "|paused=" .. (self.paused and 1 or 0) ..
       "|muted=" .. (self.muted and 1 or 0) ..
+      "|pmuted=" .. (self.player_muted and 1 or 0) ..
       "|auto=" .. (self.autoplay and 1 or 0) ..
       "|dbg=" .. (self.dbg or "") .. "'")
   end
@@ -1107,10 +1111,17 @@ function update(self, dt)
     if self.banner_timer <= 0 then
       self.banner_active = false
       self.banner_timer = nil
-      if self.banner_node then
-        pcall(gui.delete_node, self.banner_node)
-        self.banner_node = nil
+      -- Delete banner text + backing box directly on timer
+      -- expiry, paused or not, so an ad cannot leave it up.
+      if self.banner_text then
+        pcall(gui.delete_node, self.banner_text)
+        self.banner_text = nil
       end
+      if self.banner_bg then
+        pcall(gui.delete_node, self.banner_bg)
+        self.banner_bg = nil
+      end
+      self.banner_node = nil
     end
   end
   if self.paused then return end
@@ -1230,6 +1241,10 @@ function on_message(self, message_id, message, sender)
     self.paused = true
   elseif message_id == hash("ad_resume") then
     self.paused = self.user_paused or false
+  elseif message_id == hash("set_player_mute") then
+    -- GamePix Player sound toggle, reported as pmuted= in the
+    -- verify title; own mute/label untouched.
+    self.player_muted = message.muted or false
   elseif message_id == hash("set_mute") then
     self.muted = message.muted
     if self.mute_label then
@@ -1258,6 +1273,7 @@ function init(self)
   self.endless = false
   self.wave = 0
   self.muted = false
+  self.player_muted = false
   self.autoplay = false
   self.bot_hold = false
   self.paused = false
@@ -1267,6 +1283,8 @@ function init(self)
   self.banner_active = false
   self.banner_timer = nil
   self.banner_node = nil
+  self.banner_bg = nil
+  self.banner_text = nil
   self.overlay_up = false
   self.overlay_kind = nil
   self.fails = 0

@@ -1,0 +1,13 @@
+PASS  L1 score=700/700 alt=2 fabric=1 stars=3 mission=1
+PASS  L2 score=875/875 alt=1 fabric=4 stars=3 mission=1
+PASS  L3 score=850/850 alt=2 fabric=4 stars=3 mission=1
+PASS  L4 score=625/625 alt=5 fabric=1 stars=3 mission=1
+PASS  L5 score=725/725 alt=3 fabric=2 stars=3 mission=1
+PASS  L6 score=850/850 alt=2 fabric=6 stars=3 mission=1
+PASS  L7 score=625/625 alt=3 fabric=0 stars=3 mission=1
+PASS  L8 score=750/750 alt=4 fabric=3 stars=3 mission=1
+PASS  L9 score=825/825 alt=3 fabric=5 stars=3 mission=1
+PASS  L10 score=600/600 alt=4 fabric=0 stars=3 mission=1
+PASS  L11 score=800/800 alt=4 fabric=5 stars=3 mission=1
+PASS  L12 score=675/675 alt=5 fabric=2 stars=3 mission=1
+SWEEP 12/12 PASS errors=0

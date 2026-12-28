@@ -1,0 +1,385 @@
+{
+  "passed": 74,
+  "total": 74,
+  "results": [
+    {
+      "name": "page loads, title state reported",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=0|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg="
+    },
+    {
+      "name": "canvas non-blank (title distinct colors)",
+      "ok": true,
+      "detail": "distinct=524"
+    },
+    {
+      "name": "proof parsed (12 levels + endless, L1/L12 optima)",
+      "ok": true,
+      "detail": "L1=700 L12=675"
+    },
+    {
+      "name": "GamePix SDK loads (window.GamePix object)",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "GamePix lifecycle/ads/events API present",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "soundOff/soundOn handlers declared (GamePix.soundOff + GamePix.on.*)",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "GamePix loaded() reported from Lua at title",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+      "ok": true,
+      "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+    },
+    {
+      "name": "HOW TO opens overlay",
+      "ok": true,
+      "detail": "ATP|screen=howto|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=0|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=howto:open"
+    },
+    {
+      "name": "GOT IT closes howto",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=0|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "pre-roll interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "GamePix gameStart() reported from Lua at first level",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "PLAY starts L1 (bare rack, fabric and bus match generator)",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=150|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "PHOTO with nobody dressed refuses",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=143|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refuse_unassigned"
+    },
+    {
+      "name": "CUT with no selection refuses",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=142|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refuse_noselect"
+    },
+    {
+      "name": "rack card tap selects garment 1",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=1|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=140|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=select:1"
+    },
+    {
+      "name": "person tap dresses them (mirror)",
+      "ok": true,
+      "detail": "assign=1,0,0,0 cut=0,0,0,0 sewn=0,0,0,0 fabric=3 alt=0 | ATP|screen=play|level=1|sel=1|assign=1,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=139|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=assign:1>1"
+    },
+    {
+      "name": "second garment swaps the wearer (mirror)",
+      "ok": true,
+      "detail": "assign=0,1,0,0 cut=0,0,0,0 sewn=0,0,0,0 fabric=3 alt=0 | ATP|screen=play|level=1|sel=2|assign=0,1,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=132|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=assign:2>1"
+    },
+    {
+      "name": "tap wearer again takes garment back (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,0,0 sewn=0,0,0,0 fabric=3 alt=0 | ATP|screen=play|level=1|sel=2|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=131|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=unassign:2"
+    },
+    {
+      "name": "CUT -2 saves offcut as fabric (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,2,0 sewn=0,0,0,0 fabric=5 alt=1 | ATP|screen=play|level=1|sel=3|assign=0,0,0,0|cut=0,0,2,0|sewn=0,0,0,0|fabric=5|alt=1|time=129|mission=nocut:0|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=cut:3:2"
+    },
+    {
+      "name": "second cut on same garment refuses (one cut only)",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=3|assign=0,0,0,0|cut=0,0,2,0|sewn=0,0,0,0|fabric=5|alt=1|time=127|mission=nocut:0|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refuse_cutonce"
+    },
+    {
+      "name": "SEW +1 spends fabric, hem grows (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,2,0 sewn=0,0,1,0 fabric=4 alt=2 | ATP|screen=play|level=1|sel=3|assign=0,0,0,0|cut=0,0,2,0|sewn=0,0,1,0|fabric=4|alt=2|time=126|mission=nocut:0|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=sew:3"
+    },
+    {
+      "name": "UNDO reverts the sew (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,2,0 sewn=0,0,0,0 fabric=5 alt=1 | ATP|screen=play|level=1|sel=3|assign=0,0,0,0|cut=0,0,2,0|sewn=0,0,0,0|fabric=5|alt=1|time=124|mission=nocut:0|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=undo"
+    },
+    {
+      "name": "RESET clears garments and alterations (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,0,0 sewn=0,0,0,0 fabric=3 alt=0 | ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=123|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=reset"
+    },
+    {
+      "name": "Z undo restores pre-reset state (mirror)",
+      "ok": true,
+      "detail": "assign=0,0,0,0 cut=0,0,2,0 sewn=0,0,0,0 fabric=5 alt=1 | ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,2,0|sewn=0,0,0,0|fabric=5|alt=1|time=121|mission=nocut:0|mok=0|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=undo"
+    },
+    {
+      "name": "RESET again for a clean bot run (mirror)",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=120|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=reset"
+    },
+    {
+      "name": "P pauses",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=118|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "RESUME unpauses",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=117|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "M mutes",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=105|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=1|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "M unmutes",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=103|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "HUD pause button pauses",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=102|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "RESUME after HUD pause",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=102|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "HUD mute button mutes",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=99|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=1|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "HUD mute button unmutes",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=98|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "A toggles autoplay on",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=2|assign=0,0,0,0|cut=0,0,0,0|sewn=0,1,0,0|fabric=2|alt=1|time=96|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=1|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=1|dbg=sew:2"
+    },
+    {
+      "name": "autoplay wins L1 exact score, 3 stars, mission met",
+      "ok": true,
+      "detail": "ATP|screen=win|level=1|sel=4|assign=4,2,1,3|cut=0,0,0,0|sewn=0,1,0,1|fabric=1|alt=2|time=93|mission=nocut:0|mok=1|score=700|stars=3|reason=ready|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "level-complete interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "NEXT LEVEL starts L2, save unlocked it",
+      "ok": true,
+      "detail": "ATP|screen=play|level=2|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=144|mission=fabric:4|mok=0|score=0|stars=0|reason=-|unlocked=2|endless=0|wave=0|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "MENU returns to title",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=143|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "LEVELS opens level select",
+      "ok": true,
+      "detail": "ATP|screen=levels|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=143|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "locked level tap refuses and stays",
+      "ok": true,
+      "detail": "ATP|screen=levels|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=143|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refuse_locked:12"
+    },
+    {
+      "name": "level select starts L1",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=150|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=refuse_locked:12"
+    },
+    {
+      "name": "bus timer expiry loses",
+      "ok": true,
+      "detail": "ATP|screen=lose|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=0|mission=nocut:0|mok=1|score=0|stars=0|reason=bus|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "TRY AGAIN returns to play with fresh timer",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=150|mission=nocut:0|mok=1|score=0|stars=0|reason=bus|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=retry:keep"
+    },
+    {
+      "name": "MENU from L1 to title",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=149|mission=-|mok=0|score=0|stars=0|reason=bus|unlocked=2|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=retry:keep"
+    },
+    {
+      "name": "U unlocks all levels",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=149|mission=-|mok=0|score=0|stars=0|reason=bus|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "level select starts L12 after U",
+      "ok": true,
+      "detail": "ATP|screen=play|level=12|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=84|mission=smallcut:4|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "autoplay wins L12 exact score, 3 stars, mission met",
+      "ok": true,
+      "detail": "ATP|screen=win|level=12|sel=4|assign=1,2,3,4|cut=1,2,1,0|sewn=0,0,0,2|fabric=2|alt=5|time=72|mission=smallcut:4|mok=1|score=675|stars=3|reason=ready|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "win MENU returns to title",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=4|assign=1,2,3,4|cut=1,2,1,0|sewn=0,0,0,2|fabric=0|alt=0|time=72|mission=-|mok=0|score=675|stars=3|reason=ready|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "ENDLESS starts wave 1",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=125|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "P pauses in endless",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=85|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "RESUME in endless",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=85|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "M mutes in endless",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=81|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=1|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "M unmutes in endless",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=79|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "autoplay wins endless wave 1 exact score, mission met",
+      "ok": true,
+      "detail": "ATP|screen=win|level=1|sel=4|assign=1,2,4,3|cut=0,0,0,0|sewn=0,0,1,0|fabric=1|alt=1|time=73|mission=nocut:0|mok=1|score=725|stars=3|reason=ready|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "endless NEXT interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "NEXT WAVE starts wave 2",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=120|mission=fabric:4|mok=0|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=2|fails=0|paused=1|muted=0|pmuted=0|auto=0|dbg=win"
+    },
+    {
+      "name": "endless fail 1 of 3 loses the wave",
+      "ok": true,
+      "detail": "ATP|screen=lose|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=0|mission=fabric:4|mok=0|score=0|stars=0|reason=bus|unlocked=12|endless=1|wave=2|fails=1|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 1",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=115|mission=nosew:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=3|fails=1|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "endless fail 2 of 3 loses the wave",
+      "ok": true,
+      "detail": "ATP|screen=lose|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=0|mission=nosew:0|mok=1|score=0|stars=0|reason=bus|unlocked=12|endless=1|wave=3|fails=2|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 2",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=108|mission=fewalt:2|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=4|fails=2|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "endless fail 3 of 3 loses the wave",
+      "ok": true,
+      "detail": "ATP|screen=lose|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=3|alt=0|time=0|mission=fewalt:2|mok=1|score=0|stars=0|reason=bus|unlocked=12|endless=1|wave=4|fails=3|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "NEW RUN restarts endless at wave 1",
+      "ok": true,
+      "detail": "ATP|screen=play|level=1|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=2|alt=0|time=125|mission=nocut:0|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=1|wave=1|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "MENU from endless to title",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=123|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=lose"
+    },
+    {
+      "name": "Enter on title starts play",
+      "ok": true,
+      "detail": "ATP|screen=play|level=12|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=84|mission=smallcut:4|mok=1|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "final HUD MENU back to title",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=83|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "soundOff handler mutes (pmuted=1, own mute unchanged)",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=83|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=1|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "soundOn handler unmutes (pmuted=0, own mute unchanged)",
+      "ok": true,
+      "detail": "ATP|screen=title|level=0|sel=0|assign=0,0,0,0|cut=0,0,0,0|sewn=0,0,0,0|fabric=0|alt=0|time=83|mission=-|mok=0|score=0|stars=0|reason=-|unlocked=12|endless=0|wave=0|fails=0|paused=0|muted=0|pmuted=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "no \"soundOff function not declared\" warning in logs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "save file present in IndexedDB persistent mount (above-the-puddle)",
+      "ok": true,
+      "detail": "/data:21 stores=FILE_DATA FILE_DATA keys=[\"/data/.Defold\",\"/data/.above-the-puddle\",\"/data/.above-the-puddle/above-the-puddle.save\"]"
+    },
+    {
+      "name": "save/load: muted + unlocked persist across reload",
+      "ok": true,
+      "detail": "screen=title muted 1 -> 1 unlocked 12 -> 12"
+    },
+    {
+      "name": "GamePix loaded() reported again after reload",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "soundOff/soundOn still declared after reload (waited up to 30s)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page/console errors (excluding favicon 404 + GamePix SDK noise)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "log: Running...",
+    "log: ",
+    "log: %c    %c    Made with Defold    %c    %c    https://www.defold.com background: #fd6623; padding:5px 0; border: 5px; background: #272c31; color: #fafafa; padding:5px 0; background: #39a3e4; padding:5px 0; background: #ffffff; color: #000000; padding:5px 0;",
+    "log: Running...",
+    "log: ",
+    "log: %c    %c    Made with Defold    %c    %c    https://www.defold.com background: #fd6623; padding:5px 0; border: 5px; background: #272c31; color: #fafafa; padding:5px 0; background: #39a3e4; padding:5px 0; background: #ffffff; color: #000000; padding:5px 0;"
+  ]
+}
